@@ -2,7 +2,7 @@
    скрипт запомнит ваш порядок. Новые кадры дописываются в начало списка,
    названия их берутся из имени файла - потом поправьте здесь руками. */
 window.PHOTOS = [
-  {src:"photos/red-hot.jpg", title:"Red hot"},
+  {src:"photos/red-hot-original.jpg", title:"Red hot original"},
   {src:"photos/night-road.jpg", title:"Night road"},
   {src:"photos/catch-em-all.jpg", title:"Catch em all"},
   {src:"photos/reminder-of-warmth.jpg", title:"В память о тепле"},
